@@ -4,7 +4,7 @@ A simple command-line task management application built in Java that allows user
 
 ## Project URL
 
-https://github.com/hex-xel/cli-task-tracker
+https://roadmap.sh/projects/task-tracker
 
 ## Overview
 
